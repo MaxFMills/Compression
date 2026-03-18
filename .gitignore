@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.notch
+*.restored*
+*.claude
+notch/data/
+.DS_Store
